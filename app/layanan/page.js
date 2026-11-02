@@ -60,7 +60,7 @@ export default function Layanan() {
                 )}
               </div>
             </div>
-            <div className={`petak col-span-12 min-h-[22rem] lg:col-span-5 lg:min-h-0 ${i % 2 ? 'lg:order-1' : ''}`}>
+            <div className={`petak col-span-12 min-h-[16rem] sm:min-h-[22rem] lg:col-span-5 lg:min-h-0 ${i % 2 ? 'lg:order-1' : ''}`}>
               <Foto src={l.foto.src} alt={l.foto.alt} sizes="(min-width: 1024px) 500px, 100vw" posisi={l.foto.posisi} />
             </div>
           </div>

@@ -42,7 +42,7 @@ export default function Header() {
           aria-expanded={buka}
           aria-controls="menu-utama"
           onClick={() => setBuka((b) => !b)}
-          className="inline-flex min-h-11 items-center gap-3 px-2 font-display text-[1.35rem] uppercase tracking-[0.08em] text-kertas md:hidden"
+          className="inline-flex min-h-11 items-center gap-3 px-2 font-display text-[1.35rem] uppercase tracking-[0.08em] text-kertas lg:hidden"
         >
           <span>{buka ? 'Tutup' : 'Menu'}</span>
           <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round">
@@ -53,15 +53,15 @@ export default function Header() {
         <nav
           id="menu-utama"
           aria-label="Menu utama"
-          className={`${buka ? 'block' : 'hidden'} absolute inset-x-0 top-full border-b-2 border-api-500 bg-arang-950 pb-4 md:static md:block md:border-0 md:bg-transparent md:pb-0`}
+          className={`${buka ? 'block' : 'hidden'} absolute inset-x-0 top-full border-b-2 border-api-500 bg-arang-950 pb-4 lg:static lg:block lg:border-0 lg:bg-transparent lg:pb-0`}
         >
-          <ul className="flex flex-col px-4 sm:px-6 md:flex-row md:items-center md:gap-1 md:px-0">
+          <ul className="flex flex-col px-4 sm:px-6 lg:flex-row lg:items-center lg:gap-1 lg:px-0">
             {menu.map((m, i) => {
               const akt = aktif(m.href);
               if (m.khusus) {
                 return (
-                  <li key={m.href} className="mt-3 md:ml-3 md:mt-0">
-                    <Link href={m.href} aria-current={akt ? 'page' : undefined} className="tombol tombol-api w-full md:min-h-10 md:w-auto md:px-4 md:py-2 md:text-[1.15rem]">
+                  <li key={m.href} className="mt-3 lg:ml-3 lg:mt-0">
+                    <Link href={m.href} aria-current={akt ? 'page' : undefined} className="tombol tombol-api w-full lg:min-h-10 lg:w-auto lg:px-4 lg:py-2 lg:text-[1.15rem]">
                       {m.nama}
                     </Link>
                   </li>
@@ -72,13 +72,13 @@ export default function Header() {
                   <Link
                     href={m.href}
                     aria-current={akt ? 'page' : undefined}
-                    className={`relative flex min-h-14 items-center gap-4 border-b border-arang-700 font-display text-[2rem] uppercase leading-none tracking-[0.04em] md:min-h-11 md:border-0 md:px-3 md:text-[1.2rem] md:tracking-[0.07em] ${
-                      akt ? 'text-api-400 md:text-kertas' : 'text-kertas md:text-baja-300 md:hover:text-api-400'
+                    className={`relative flex min-h-14 items-center gap-4 border-b border-arang-700 font-display text-[2rem] uppercase leading-none tracking-[0.04em] lg:min-h-11 lg:border-0 lg:px-3 lg:text-[1.2rem] lg:tracking-[0.07em] ${
+                      akt ? 'text-api-400 lg:text-kertas' : 'text-kertas lg:text-baja-300 lg:hover:text-api-400'
                     }`}
                   >
-                    <span className="no-garis w-14 text-[2.4rem] text-arang-500 md:hidden" data-no={String(i + 1).padStart(2, '0')} aria-hidden="true" />
+                    <span className="no-garis w-14 text-[2.4rem] text-arang-500 lg:hidden" data-no={String(i + 1).padStart(2, '0')} aria-hidden="true" />
                     {m.nama}
-                    {akt && <span aria-hidden="true" className="absolute inset-x-3 bottom-0 hidden h-[3px] bg-api-500 md:block" />}
+                    {akt && <span aria-hidden="true" className="absolute inset-x-3 bottom-0 hidden h-[3px] bg-api-500 lg:block" />}
                   </Link>
                 </li>
               );

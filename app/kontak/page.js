@@ -41,11 +41,11 @@ export default function Kontak() {
             <div className="petak petak-gelap p-6 md:p-8">
               <h2 className="judul text-[2.2rem]">Jam kerja</h2>
               <dl className="mt-4">
-                <div className="flex justify-between gap-4 border-b border-arang-600 py-2.5">
+                <div className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b border-arang-600 py-2.5">
                   <dt>{site.jam.hari}</dt>
                   <dd className="mono text-kertas">{site.jam.buka} sampai {site.jam.tutup} {site.jam.zona}</dd>
                 </div>
-                <div className="flex justify-between gap-4 py-2.5">
+                <div className="flex flex-wrap justify-between gap-x-4 gap-y-1 py-2.5">
                   <dt>Minggu dan hari libur</dt>
                   <dd className="mono text-kertas">Tutup</dd>
                 </div>

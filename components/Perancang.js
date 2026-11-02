@@ -33,16 +33,18 @@ function ContohAtap({ id }) {
 
 function KotakBiaya({ h, link }) {
   return (
-    <div className="petak petak-api p-5 md:p-6">
-      <p className="label">Perkiraan biaya contoh</p>
-      <p className="mt-1 font-display text-[clamp(2.4rem,8vw,3.6rem)] leading-none">
-        <bdi>{rupiah(h.total)}</bdi>
-      </p>
-      <p className="mono mt-1 text-[0.9rem]">
-        Kisaran <bdi>{rupiah(h.bawah)}</bdi> sampai <bdi>{rupiah(h.atas)}</bdi>
-      </p>
-      <p className="label mt-3 border-t-2 border-arang-950 pt-2 font-medium">{LABEL_HITUNG}</p>
-      <a href={link} target="_blank" rel="noopener noreferrer" className="tombol tombol-gelap mt-4 w-full">
+    <div className="petak petak-api p-5 md:p-6 lg:grid lg:grid-cols-[1fr_auto] lg:items-end lg:gap-x-6 lg:py-5">
+      <div>
+        <p className="label">Perkiraan biaya contoh</p>
+        <p className="mt-1 font-display text-[clamp(2.4rem,8vw,3.6rem)] leading-none lg:text-[3.2rem]">
+          <bdi>{rupiah(h.total)}</bdi>
+        </p>
+        <p className="mono mt-1 text-[0.9rem]">
+          Kisaran <bdi>{rupiah(h.bawah)}</bdi> sampai <bdi>{rupiah(h.atas)}</bdi>
+        </p>
+        <p className="label mt-3 border-t-2 border-arang-950 pt-2 font-medium">{LABEL_HITUNG}</p>
+      </div>
+      <a href={link} target="_blank" rel="noopener noreferrer" className="tombol tombol-gelap mt-4 w-full lg:mt-0 lg:w-56">
         Minta survei ukur lewat WhatsApp
       </a>
     </div>
@@ -121,9 +123,9 @@ export default function Perancang() {
     <div className="bungkus">
       <div className="grid gap-1.5 lg:grid-cols-12 lg:items-start">
         {/* Pratinjau: menempel di atas saat menggulir kontrol */}
-        <div className="sticky top-[4.4rem] z-30 grid gap-1.5 lg:order-2 lg:col-span-7 lg:top-24">
+        <div className="z-30 grid gap-1.5 tinggi:sticky tinggi:top-[4.125rem] md:tinggi:top-[4.875rem] lg:order-2 lg:col-span-7 lg:tinggi:top-[5.5rem]">
           <figure className="petak petak-kertas p-2 md:p-4">
-            <GambarKanopi {...s} gaya="kertas" />
+            <GambarKanopi {...s} gaya="kertas" className="tinggi:max-h-[38svh] lg:tinggi:max-h-[calc(100svh-21.5rem)]" />
             <figcaption className="label mt-1 px-1 text-arang-600 max-lg:hidden">
               Gambar berubah mengikuti pilihanmu. Bentuk akhir ditentukan setelah survei.
             </figcaption>

@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* varian untuk layar yang cukup tinggi: pratinjau Rancang Kanopi hanya menempel bila ada ruang (HP lanskap tidak) */
+@custom-variant tinggi (@media (min-height: 600px));
+
 /* Token desain Gurat Baja: arang (hitam bengkel) + api (oranye las). `static` supaya semua variabel
    tetap keluar walau hanya dipakai lewat var() di CSS biasa. */
 @theme static {
@@ -61,7 +64,9 @@
   fieldset > legend { float: left; width: 100%; padding: 0; }
   fieldset > legend + * { clear: both; }
   /* halaman Rancang Kanopi punya pratinjau yang menempel di atas: sisakan ruang saat fokus berpindah */
-  :root:has(.halaman-rancang) { scroll-padding-top: 21rem; }
+  :root:has(.halaman-rancang) { scroll-padding-top: 6rem; }
+  @media (min-height: 600px) { :root:has(.halaman-rancang) { scroll-padding-top: 21rem; } }
+  @media (min-height: 600px) and (min-width: 768px) { :root:has(.halaman-rancang) { scroll-padding-top: 35rem; } }
   @media (min-width: 1024px) { :root:has(.halaman-rancang) { scroll-padding-top: 6rem; } }
   /* area sentuh: tautan dan tombol di daftar/footer/menu tidak boleh lebih kecil dari 24 px */
   a, button, summary, label[for], input[type="range"] {
@@ -327,6 +332,11 @@
   .baca th, .baca td { padding: 0.7rem 0.8rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-arang-600); }
   .baca thead th { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 500; color: var(--color-baja-400); border-bottom: 2px solid var(--color-api-500); }
   .baca tbody th { color: var(--color-kertas); font-weight: 600; }
+  /* HP sangat sempit (320 px): tabel perbandingan dirapatkan supaya tidak melebihi layar */
+  @media (max-width: 359px) {
+    .baca th, .baca td { padding: 0.6rem 0.45rem; }
+    .baca thead th { font-size: 0.7rem; letter-spacing: 0.04em; }
+  }
 
   /* ===== gambar garis yang digoreskan satu kali saat muncul ===== */
   .gurat path.g, .gurat line.g, .gurat polyline.g {

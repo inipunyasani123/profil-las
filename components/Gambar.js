@@ -2,7 +2,7 @@
 // Semua garis memakai warna kertas di atas pelat gelap, ukuran memakai oranye. Teks minimal setara 12 px di HP.
 import GambarKanopi from './GambarKanopi';
 
-const T = { fontFamily: 'var(--font-mono)', fontSize: 17, fontWeight: 500 };
+const T = { fontFamily: 'var(--font-mono)', fontSize: 20, fontWeight: 500 };
 const KERTAS = '#f1ebdd';
 const API = '#ff8a3d';
 
@@ -54,7 +54,7 @@ function Pagar() {
       <circle cx="340" cy="253" r="3.6" />
       <UkurH x1={100} x2={380} y={288} label="4,0 m" />
       <UkurV x={46} y1={138} y2={250} label="1,6 m" />
-      <text x="156" y="128" textAnchor="middle" fill={KERTAS} stroke="none" style={T}>pintu kecil</text>
+      <text x="104" y="126" textAnchor="start" fill={KERTAS} stroke="none" style={T}>pintu kecil</text>
     </>
   );
 }
@@ -157,7 +157,7 @@ const JUDUL = {
 
 export default function GambarProyek({ id, className = '' }) {
   if (id === 'kanopi') {
-    return <GambarKanopi model="lengkung" lebar={3} panjang={5} atap="poli" gaya="garis" className={className} />;
+    return <GambarKanopi model="lengkung" lebar={3} panjang={5} atap="poli" gaya="garis" teks={26} className={className} />;
   }
   const Isi = ISI[id];
   if (!Isi) return null;

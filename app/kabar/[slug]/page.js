@@ -53,7 +53,7 @@ export default async function Tulisan({ params }) {
       </div>
 
       <div className="bungkus mt-10 grid gap-10 lg:grid-cols-12 lg:gap-14">
-        <div className="lg:col-span-8">
+        <div className="min-w-0 lg:col-span-8">
           <IsiTulisan isi={k.isi} />
         </div>
         <aside aria-label="Tulisan lain dan ajakan" className="grid content-start gap-1.5 lg:col-span-4">

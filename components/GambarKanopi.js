@@ -58,6 +58,7 @@ export default function GambarKanopi({
   gurat = false,
   className = '',
   label,
+  teks = 23,
 }) {
   const W = lebar;
   const L = panjang;
@@ -202,9 +203,9 @@ export default function GambarKanopi({
       {/* ukuran */}
       {ukuran && (
         <g>
-          <Dim a={kiriBawah} b={kananBawah} n={[0, 1]} off={26} label={`${fmtM(W)} m`} warna={c.ukur} />
-          <Dim a={kananBawah} b={kananBelakang} n={nL} off={26} label={`${fmtM(L)} m`} warna={c.ukur} />
-          <Dim a={kiriBawah} b={[kiriBawah[0], tinggiKiri[1]]} n={[-1, 0]} off={24} label={`${fmtM(g.ht)} m`} warna={c.ukur} />
+          <Dim a={kiriBawah} b={kananBawah} n={[0, 1]} off={26} label={`${fmtM(W)} m`} warna={c.ukur} teks={teks} />
+          <Dim a={kananBawah} b={kananBelakang} n={nL} off={26} label={`${fmtM(L)} m`} warna={c.ukur} teks={teks} />
+          <Dim a={kiriBawah} b={[kiriBawah[0], tinggiKiri[1]]} n={[-1, 0]} off={24} label={`${fmtM(g.ht)} m`} warna={c.ukur} teks={teks} />
         </g>
       )}
     </svg>

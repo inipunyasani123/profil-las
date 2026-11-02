@@ -48,7 +48,7 @@ export default function Beranda() {
               <GambarKanopi gaya="garis" gurat ukuran={false} model="lengkung" lebar={3} panjang={5} atap="poli" />
             </div>
             <Percikan animasi className="absolute right-2 top-2 h-20 w-20 md:h-24 md:w-24" />
-            <p className="label relative text-baja-300">Gambar kerja contoh: kanopi lengkung 3 × 5 m</p>
+            <p className="label relative text-balance text-baja-300">Gambar kerja contoh: kanopi lengkung 3 × 5 m</p>
           </div>
 
           <div className="petak col-span-7 min-h-[11rem] lg:col-span-3 lg:min-h-0">

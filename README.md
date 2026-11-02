@@ -20,7 +20,7 @@ Lima halaman isi paket:
 
 Satu halaman tambahan:
 
-- **Rancang Kanopi** (`/rancang-kanopi`): pilih model (datar, lengkung, miring), lebar dan panjang (1,5 sampai 6 m dan 2 sampai 12 m), enam warna cat, dan tiga jenis atap (uPVC dinonaktifkan untuk model lengkung karena bahannya kaku). Gambar kerja dalam proyeksi miring berubah langsung (tiang bertambah tiap sekitar 3 m panjang), lalu keluar ringkasan spesifikasi, rincian perkiraan biaya contoh, dan tombol "Minta survei ukur lewat WhatsApp" yang membawa pilihan pengunjung. Semua angka diberi label permanen "Contoh perhitungan, bukan penawaran harga" dan "Contoh harga, bukan harga pasar". Tautan `?model=datar|lengkung|miring` membuka alat dengan model terpilih.
+- **Rancang Kanopi** (`/rancang-kanopi`): pilih model (datar, lengkung, miring), lebar dan panjang (1,5 sampai 6 m dan 2 sampai 12 m), enam warna cat, dan tiga jenis atap (uPVC dinonaktifkan untuk model lengkung karena bahannya kaku). Gambar kerja dalam proyeksi miring berubah langsung (tiang bertambah tiap sekitar 3 m panjang), lalu keluar ringkasan spesifikasi, rincian perkiraan biaya contoh, dan tombol "Minta survei ukur lewat WhatsApp" yang membawa pilihan pengunjung. Pratinjau gambar menempel di atas saat kontrol digulir (hanya bila layar cukup tinggi, jadi HP lanskap tidak tertutup) dan tinggi gambarnya menyesuaikan layar supaya angka biaya dan tombol tetap terlihat di laptop pendek. Semua angka diberi label permanen "Contoh perhitungan, bukan penawaran harga" dan "Contoh harga, bukan harga pasar". Tautan `?model=datar|lengkung|miring` membuka alat dengan model terpilih.
 
 Selain itu: halaman 404 bergaya ("Sambungan terlepas"), `robots.txt`, `sitemap.xml`, ikon, dan gambar Open Graph.
 

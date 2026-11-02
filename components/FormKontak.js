@@ -8,7 +8,7 @@ export default function FormKontak() {
   const ubah = (k) => (e) => setF((s) => ({ ...s, [k]: e.target.value }));
 
   const pesan = [
-    `Halo Gurat Baja, saya${f.nama.trim() ? ` ${f.nama.trim()}` : ''}.`,
+    f.nama.trim() ? `Halo Gurat Baja, saya ${f.nama.trim()}.` : 'Halo Gurat Baja.',
     f.pekerjaan ? `Saya mau tanya soal: ${f.pekerjaan}.` : 'Saya mau tanya soal pekerjaan las.',
     f.ukuran.trim() ? `Perkiraan ukuran: ${f.ukuran.trim()}.` : null,
     f.lokasi.trim() ? `Lokasi: ${f.lokasi.trim()}, Kediri.` : null,
@@ -61,7 +61,7 @@ export default function FormKontak() {
       </div>
 
       <div>
-        <button type="submit" className="tombol tombol-api w-full sm:w-auto">Buka WhatsApp dengan pesan ini</button>
+        <button type="submit" className="tombol tombol-api w-full text-balance sm:w-auto">Buka WhatsApp dengan pesan ini</button>
         <p className="mt-3 text-[0.95rem] text-baja-400">Tombol ini membuka WhatsApp di perangkatmu dan kamu memilih sendiri kontak tujuannya. Tidak ada data yang dikirim ke server situs ini.</p>
       </div>
     </form>

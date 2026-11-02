@@ -33,7 +33,7 @@ export default function PetaContoh({ className = '' }) {
       </g>
       <text x="252" y="112" fill="#f1ebdd" style={{ fontFamily: 'var(--font-display)', fontSize: 26, letterSpacing: 1 }}>GURAT BAJA</text>
       <text x="14" y="108" fill="#a8a193" style={{ fontFamily: 'var(--font-mono)', fontSize: 17 }}>Jl. Percikan</text>
-      <text x="14" y="300" fill="#a8a193" style={{ fontFamily: 'var(--font-mono)', fontSize: 17 }}>sungai (ilustrasi)</text>
+      <text x="182" y="310" fill="#a8a193" style={{ fontFamily: 'var(--font-mono)', fontSize: 17 }}>sungai (ilustrasi)</text>
     </svg>
   );
 }
